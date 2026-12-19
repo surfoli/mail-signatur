@@ -1,128 +1,90 @@
-<!DOCTYPE html>
-<html lang="de">
+<!doctype html>
+<html lang="de-CH">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Mail Signatur - D³ Webstudio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background-color: #f5f5f5;
-            padding: 40px;
-            margin: 0;
-        }
-        .preview-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .preview-label {
-            font-size: 12px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: #888;
-            margin-bottom: 20px;
-        }
-        .email-mock {
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            padding: 40px;
-        }
-        .email-body {
-            color: #333;
-            font-size: 14px;
-            line-height: 1.6;
-            margin-bottom: 30px;
-            padding-bottom: 30px;
-            border-bottom: 1px solid #eee;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D³ Webstudio · Webdesign Solothurn · Mail-Signatur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;background-color:#fff}
+    main {max-width:637px;margin:0 auto;padding:24px 16px}
+    a:hover {text-decoration:underline !important}
+  </style>
+  <!-- SIGNATUR STIL -->
+<style>
+@media screen and (max-width:670px) {
+  .d3-innen {padding:0 0 2px !important}
+  .d3-firma {max-width:100% !important;padding-bottom:16px !important;border-bottom:1px solid #0a0a0a;margin-bottom:20px}
+  .d3-trenner {border-left:0 !important;padding-left:0 !important}
+  .d3-daten {max-width:384px !important}
+}
+@media screen and (max-width:419px) {
+  .d3-foto {max-width:152px !important}
+  .d3-daten {max-width:340px !important}
+  .d3-name {font-size:20px !important;line-height:23px !important}
+  .d3-rolle {padding-bottom:8px !important}
+  .d3-klein {font-size:13px !important;line-height:18px !important}
+  .d3-tel {padding-top:12px !important}
+  .d3-kontakt {width:158px !important}
+  .d3-symbole {padding-top:12px !important}
+}
+@media screen and (max-width:366px) {
+  .d3-foto {max-width:130px !important}
+  .d3-daten {max-width:293px !important}
+
+  .d3-name {font-size:18px !important;line-height:21px !important}
+  .d3-klein {font-size:12px !important;line-height:16px !important}
+  .d3-kontakt {width:143px !important}
+  .d3-rolle {padding:2px 0 5px !important}
+  .d3-tel {padding-top:9px !important}
+  .d3-symbole {padding-top:9px !important}
+  .d3-symbol {width:17px !important;height:17px !important}
+}
+</style>
+  <!-- SIGNATUR STIL ENDE -->
 </head>
 <body>
-    <div class="preview-container">
-        <div class="preview-label">E-Mail Signatur Preview</div>
-        <div class="email-mock">
-            <div class="email-body">
-                Hallo,<br><br>
-                vielen Dank für Ihre Anfrage. Ich melde mich schnellstmöglich bei Ihnen.<br><br>
-                Freundliche Grüsse
-            </div>
-            
-            <!-- SIGNATUR START - Kopiere ab hier -->
-            <table cellpadding="15" cellspacing="0" border="0" style="font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14px; line-height: 1.4; color: #000000; background-color: #ffffff;">
-                <tr>
-                    <td style="padding-right: 20px; vertical-align: top;">
-                        <img src="https://surfoli.github.io/mail-signatur/profilbild_olivierdurand_d3.png" alt="Olivier Durand - D³ Webstudio" width="140" height="140" style="display: block;">
-                    </td>
-                    <td style="vertical-align: top; border-left: 2px solid #000000; padding-left: 20px;">
-                        <table cellpadding="0" cellspacing="0" border="0">
-                            <tr>
-                                <td style="font-size: 18px; font-weight: 700; color: #000000; padding-bottom: 2px;">
-                                    Olivier Durand
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="font-size: 12px; font-weight: 500; color: #888888; padding-bottom: 4px;">
-                                    Gründer
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="font-size: 13px; font-weight: 500; color: #555555; padding-bottom: 12px;">
-                                    D³ Webstudio | Webdesign Agentur Solothurn
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="padding-bottom: 4px;">
-                                    <a href="tel:+41772325653" style="color: #000000; text-decoration: none; font-size: 13px;">
-                                        <span style="color: #888888;">Tel:</span> +41 77 232 56 53
-                                    </a>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="padding-bottom: 4px;">
-                                    <a href="mailto:info@d3webstudio.ch" style="color: #000000; text-decoration: none; font-size: 13px;">
-                                        <span style="color: #888888;">Mail:</span> info@d3webstudio.ch
-                                    </a>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="padding-bottom: 12px;">
-                                    <a href="https://www.d3webstudio.ch" style="color: #000000; text-decoration: none; font-size: 13px;">
-                                        <span style="color: #888888;">Web:</span> d3webstudio.ch
-                                    </a>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>
-                                    <table cellpadding="0" cellspacing="0" border="0">
-                                        <tr>
-                                            <td style="padding-right: 12px;">
-                                                <a href="https://www.linkedin.com/in/olivierdurand-d3/" target="_blank">
-                                                    <img src="https://surfoli.github.io/mail-signatur/icon_linkedin.png" width="24" height="24" alt="LinkedIn" style="display: block; border: 0;">
-                                                </a>
-                                            </td>
-                                            <td style="padding-right: 12px;">
-                                                <a href="https://share.google/YoH2XOfxIz9TD5Vmp" target="_blank">
-                                                    <img src="https://surfoli.github.io/mail-signatur/icon_google.png" width="24" height="24" alt="Google" style="display: block; border: 0;">
-                                                </a>
-                                            </td>
-                                            <td>
-                                                <a href="https://wa.me/41772325653" target="_blank">
-                                                    <img src="https://surfoli.github.io/mail-signatur/icon_whatsapp.png" width="24" height="24" alt="WhatsApp" style="display: block; border: 0;">
-                                                </a>
-                                            </td>
-                                        </tr>
-                                    </table>
-                                </td>
-                            </tr>
-                        </table>
-                    </td>
-                </tr>
-            </table>
-            <!-- SIGNATUR ENDE -->
-            
-        </div>
-    </div>
+<main>
+<!-- SIGNATUR START -->
+<table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" class="d3-signatur" style="width:100%;max-width:637px;border-spacing:0;border-collapse:collapse;background-color:#ffffff;text-align:left;">
+  <tbody><tr>
+    <td class="d3-innen" style="padding:0 0 2px;font-size:0;line-height:0;vertical-align:top;">
+      <!--[if mso]><table role="presentation" border="0" cellspacing="0" cellpadding="0" width="637"><tr><td width="190" valign="top"><![endif]-->
+      <div class="d3-firma" style="display:inline-block;width:100%;max-width:190px;vertical-align:top;padding-bottom:30px;">
+        <div class="d3-name" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:23px;line-height:26px;font-weight:720;letter-spacing:-0.035em;margin:-2px 0 0;">D³ Webstudio</div>
+        <div class="d3-klein" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:14px;line-height:20px;letter-spacing:-0.01em;padding:3px 0 0;">Webdesign Solothurn</div>
+      </div><!--[if mso]></td><td width="447" valign="top"><![endif]--><div class="d3-daten" style="display:inline-block;width:100%;max-width:447px;vertical-align:top;">
+       <div class="d3-trenner" style="border-left:1px solid #0a0a0a;padding-left:43px;padding-left:clamp(0px,calc(100% - 404px),43px);">
+        <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" style="width:100%;table-layout:fixed;border-collapse:collapse;text-align:left;">
+          <tbody><tr>
+            <td valign="top" style="vertical-align:top;padding:0 16px 0 0;">
+              <img class="d3-foto" src="https://www.d3webstudio.ch/Olivier_Durand_D3_Profilbild.webp" alt="Olivier Durand" width="169" height="169" style="display:block;width:100%;max-width:169px;height:auto;border:0;">
+            </td>
+            <td class="d3-kontakt" valign="top" width="174" style="width:174px;padding:0;vertical-align:top;">
+                <div class="d3-name" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:23px;line-height:26px;font-weight:720;letter-spacing:-0.035em;margin:-2px 0 0;">Olivier Durand</div>
+                <div class="d3-klein d3-rolle" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:14px;line-height:20px;letter-spacing:-0.01em;padding:3px 0 11px;">Gründer</div>
+                <div class="d3-klein d3-tel" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:14px;line-height:20px;letter-spacing:-0.01em;padding-top:14px;"><a href="tel:+41772325653" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;text-decoration:none;white-space:nowrap;">+41 77 232 56 53</a></div>
+                <div class="d3-klein" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:14px;line-height:20px;letter-spacing:-0.01em;padding-top:2px;"><a href="mailto:info@d3webstudio.ch" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;text-decoration:none;white-space:nowrap;">info@d3webstudio.ch</a></div>
+                <div class="d3-klein" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;font-size:14px;line-height:20px;letter-spacing:-0.01em;padding-top:2px;"><a href="https://www.d3webstudio.ch" style="font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;color:#0a0a0a;text-decoration:none;white-space:nowrap;">d3webstudio.ch</a></div>
+                <div class="d3-symbole" style="padding-top:14px;font-size:0;line-height:0;">
+                  <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+                    <tbody><tr>
+                      <td style="padding:0 16px 0 0;line-height:0;font-size:0;"><a href="https://www.linkedin.com/in/olivierdurand-d3/" style="display:block;text-decoration:none;"><img class="d3-symbol" src="https://surfoli.github.io/mail-signatur/icon_linkedin.png" width="19" height="19" alt="LinkedIn" style="display:block;border:0;width:19px;height:19px;"></a></td>
+                      <td style="padding:0 16px 0 0;line-height:0;font-size:0;"><a href="https://share.google/YoH2XOfxIz9TD5Vmp" style="display:block;text-decoration:none;"><img class="d3-symbol" src="https://surfoli.github.io/mail-signatur/icon_google.png" width="19" height="19" alt="Google" style="display:block;border:0;width:19px;height:19px;"></a></td>
+                      <td style="padding:0 0px 0 0;line-height:0;font-size:0;"><a href="https://wa.me/41772325653" style="display:block;text-decoration:none;"><img class="d3-symbol" src="https://surfoli.github.io/mail-signatur/icon_whatsapp.png" width="19" height="19" alt="WhatsApp" style="display:block;border:0;width:19px;height:19px;"></a></td>
+                    </tr></tbody>
+                  </table>
+                </div>
+            </td>
+          </tr></tbody>
+        </table>
+       </div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </td>
+  </tr></tbody>
+</table>
+<!-- SIGNATUR ENDE -->
+</main>
 </body>
 </html>
